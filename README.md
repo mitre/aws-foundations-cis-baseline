@@ -1,6 +1,6 @@
 # aws-foundations-cis-baseline
 
-InSpec profile to validate the secure configuration of Amazon Web Services against [CIS Amazon Web Services Foundations Benchmark Version 2.0.0](https://www.cisecurity.org/cis-benchmarks/) - 06-28-2023
+InSpec profile with tests mapped to the [CIS Amazon Web Services Foundations Benchmark Version 2.0.0](https://www.cisecurity.org/cis-benchmarks/) - 06-28-2023. Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Getting Started
 

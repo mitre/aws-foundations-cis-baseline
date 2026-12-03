@@ -5,7 +5,7 @@ maintainer: "MITRE SAF Team"
 copyright: "MITRE, 2023"
 copyright_email: "saf@groups.mitre.org"
 license: "Apache-2.0"
-summary: "InSpec Validation Profile for the CIS AWS Foundations Benchmark v2.0"
+summary: "InSpec profile with tests mapped to the CIS Amazon Web Services Foundations Benchmark Version 2.0.0 - 06-28-2023"
 version: 2.0.5
 inspec_version: ">= 4.0"
 supports:
